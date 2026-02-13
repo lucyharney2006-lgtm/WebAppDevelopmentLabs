@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+       <meta charset="utf-8">
+       <title>Exercise Three</title>
+
+</head>
+
+<body>
+       <h1>Exercise Three</h1>
+       <h3>See the console for output</h3>
+
+
+       <script>
+
+const students = [
+       {name: "Jack", age:19, grade:"C"},
+       {name: "Maria", age:18, grade:"D"},
+       {name: "Joan", age:21, grade:"A"},
+       {name: "Amy", age:19, grade:"B"},
+       {name: "Michael", age:22, grade:"C"},
+
+       
+];
+
+console.log("Number of students:", students.length);
+
+students.push({name: "James", age:20, grade:"A"}); 
+
+console.log(students.length);
+
+
+students.forEach(students => console.log(`${students.name}`))
+
+       </script>
+
+</body>
+
+</html>
